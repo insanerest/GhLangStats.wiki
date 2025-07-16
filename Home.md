@@ -25,7 +25,6 @@ This wiki provides documentation for installing, using, and contributing to GhLa
 ### 📦 Getting Started
 - [Installation Guide](./Installation-Guide)
 - [CLI Usage](./CLI-Usage)
-- [API Reference](./API-Reference)
 
 ### 📈 Output
 - [Examples](./Examples)
