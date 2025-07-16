@@ -52,6 +52,17 @@ node ./bin/cli.js -p insanerest
 
 ---
 
+## 🚀 Linking it globally
+
+To link the CLI globally for use as `ghlangstats <options>`:
+
+1. Head into the root folder of the project.
+2. Type `npm run buildcli`.
+3. To verify it has been linked, type `ghlangstats -V`.
+
+
+---
+
 ## 📦 Using as a Module
 
 In your own Node.js project, you can import and use GhLangStats source code by referencing the cloned repo or by copying relevant files.
@@ -99,6 +110,7 @@ Run the CLI and check for version output:
 
 ```bash
 node ./bin/cli.js --version
+# or ghlangstats --version if linked
 ```
 
 Expected output:
