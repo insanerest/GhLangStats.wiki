@@ -1,6 +1,6 @@
 # 🧠 Welcome to the GhLangStats Wiki
 
-**GhLangStats** is a fast, developer-friendly CLI and API that analyzes the public repositories of any GitHub user to summarize their programming language and framework usage.
+**GhLangStats** is a fast, developer-friendly CLI that analyzes the public repositories of any GitHub user to summarize their programming language and framework usage.
 
 This wiki provides documentation for installing, using, and contributing to GhLangStats.
 
@@ -25,7 +25,7 @@ This wiki provides documentation for installing, using, and contributing to GhLa
 ### 📦 Getting Started
 - [Installation Guide](./Installation-Guide)
 - [CLI Usage](./CLI-Usage)
-
+<!-- 
 ### 📈 Output
 - [Examples](./Examples)
 - [Output Formats](./Output-Formats)
@@ -34,6 +34,7 @@ This wiki provides documentation for installing, using, and contributing to GhLa
 - [Contributing Guide](./Contributing)
 - [Project Setup](./Project-Setup)
 - [Testing](./Testing)
+-->
 
 ---
 
