@@ -57,8 +57,19 @@ node ./bin/cli.js -p insanerest
 To link the CLI globally for use as `ghlangstats <options>`:
 
 1. Head into the root folder of the project.
-2. Type `npm run buildcli`.
-3. To verify it has been linked, type `ghlangstats -V`.
+2. Then type:
+
+ ```bash
+npm run linkcli
+```
+
+
+3. To verify it has been linked, type:
+
+
+```bash
+ghlangstats -V
+```
 
 
 ---
