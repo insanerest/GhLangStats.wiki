@@ -47,7 +47,7 @@ node ./bin/cli.js <options>
 Example:
 
 ```bash
-node ./bin/cli.js -p insanerest
+node ./bin/cli.js -u insanerest
 ```
 
 ---
