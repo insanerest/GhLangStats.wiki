@@ -251,6 +251,9 @@ To add a GitHub token, create a `.env` file in the root of the project and set t
 GITHUB_TOKEN=YOUR_TOKEN_HERE
 ```
 
+> [!WARNING]
+> **You should NEVER commit the .env file to the repo. ALWAYS MAKE SURE IT IS IN YOUR `.gitignore`**.
+
 > [!NOTE]
 > Ensure no whitespace surrounds the assignment operator (=), as it may result in incorrect parsing by dotenv.
 
