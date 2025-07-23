@@ -81,8 +81,8 @@ In your own Node.js project, you can import and use GhLangStats source code by r
 Example usage:
 
 ```js
-const getUserStats = require('./path-to-ghlangstats/utils/getUserStats.js');
-const getRepoStats = require('./path-to-ghlangstats/utils/getRepoStats.js');
+const getUserStats = require('./path-to-ghlangstats/src/fetchers/getUserStats.js');
+const getRepoStats = require('./path-to-ghlangstats/src/fetchers/getRepoStats.js');
 
 (async () => {
   const profileResult = await getUserStats('insanerest');
